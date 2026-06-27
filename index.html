@@ -4,10 +4,10 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="google-site-verification" content="4izad40OxI6OBFTPP5PVtKa3qo59cakUkgSFomPMQo4" />
-  <title>Pixelo Studio — Modern Websites for Entrepreneurs & Small Businesses</title>
+  <title>Toilune — Modern Websites for Entrepreneurs & Small Businesses</title>
   <link rel="icon" type="image/svg+xml" href="favicon.svg" />
   <link rel="shortcut icon" href="favicon.svg" />
-  <meta name="description" content="Pixelo Studio builds modern, fast, and custom websites for entrepreneurs, freelancers, and small businesses. Based in Lorient, France. Available on Fiverr & Malt." />
+  <meta name="description" content="Toilune builds modern, fast, and custom websites for entrepreneurs, freelancers, and small businesses. Based in Lorient, France. Available on Fiverr & Malt." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -166,6 +166,7 @@
       display: flex; align-items: center; gap: 10px;
       text-decoration: none;
     }
+    .logo-moon { width: 32px; height: 32px; display: block; flex-shrink: 0; }
     .logo-mark {
       display: grid; grid-template-columns: repeat(3,1fr); gap: 3px;
       width: 34px;
@@ -627,14 +628,19 @@
 <nav id="nav">
   <div class="nav-inner">
     <a href="#" class="nav-logo">
-      <div class="logo-mark">
-        <span></span><span></span><span></span>
-        <span></span><span></span><span></span>
-        <span></span><span></span><span></span>
-      </div>
+      <svg class="logo-moon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="moonGradNav" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#09b8a6"/><stop offset=".5" stop-color="#3d6fde"/><stop offset="1" stop-color="#6b52e0"/>
+          </linearGradient>
+        </defs>
+        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" fill="url(#moonGradNav)"/>
+        <circle cx="18.5" cy="5" r="0.9" fill="#3d6fde"/>
+        <circle cx="20.5" cy="8.2" r="0.6" fill="#09b8a6"/>
+      </svg>
       <div class="logo-text">
-        <span class="p">PIXELO</span>
-        <span class="s">Studio</span>
+        <span class="p">TOILUNE</span>
+        <span class="s">Web Studio</span>
       </div>
     </a>
 
@@ -673,7 +679,7 @@
       </h1>
 
       <p class="hero-desc" data-i18n="heroDesc">
-        Pixelo Studio builds modern, fast, and custom websites for entrepreneurs,
+        Toilune builds modern, fast, and custom websites for entrepreneurs,
         freelancers, and small businesses. From design to launch, we handle
         everything — so you can focus on what you do best.
       </p>
@@ -881,7 +887,7 @@
       </svg>
       <p style="font-size:0.8rem;font-weight:300;line-height:1.75;color:var(--gray);">
         <span data-i18n-html="disclaimer"><strong style="color:var(--gray2);font-weight:500;">About these projects —</strong>
-        The websites showcased above — <em>Aether Studio</em> and <em>Maison Aurèle</em> — are fully functional concept sites designed and built from scratch by Pixelo Studio as demonstration pieces. They are not affiliated with any real company or brand, and were created exclusively to illustrate the quality and range of work we deliver to our clients.</span>
+        The websites showcased above — <em>Aether Studio</em> and <em>Maison Aurèle</em> — are fully functional concept sites designed and built from scratch by Toilune as demonstration pieces. They are not affiliated with any real company or brand, and were created exclusively to illustrate the quality and range of work we deliver to our clients.</span>
       </p>
     </div>
 
@@ -948,7 +954,7 @@
       </div>
 
       <div>
-        <div class="tag" data-i18n="whyTag">Why Pixelo Studio</div>
+        <div class="tag" data-i18n="whyTag">Why Toilune</div>
         <h2 class="section-title" data-i18n-html="whyTitle">Quality you can<br><span class="grad-text">see and measure.</span></h2>
 
         <div class="why-list">
@@ -1065,14 +1071,19 @@
 
       <div>
         <a href="#" class="nav-logo" style="text-decoration:none;">
-          <div class="logo-mark">
-            <span></span><span></span><span></span>
-            <span></span><span></span><span></span>
-            <span></span><span></span><span></span>
-          </div>
+          <svg class="logo-moon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="moonGradFoot" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#09b8a6"/><stop offset=".5" stop-color="#3d6fde"/><stop offset="1" stop-color="#6b52e0"/>
+              </linearGradient>
+            </defs>
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" fill="url(#moonGradFoot)"/>
+            <circle cx="18.5" cy="5" r="0.9" fill="#3d6fde"/>
+            <circle cx="20.5" cy="8.2" r="0.6" fill="#09b8a6"/>
+          </svg>
           <div class="logo-text">
-            <span class="p">PIXELO</span>
-            <span class="s">Studio</span>
+            <span class="p">TOILUNE</span>
+            <span class="s">Web Studio</span>
           </div>
         </a>
         <p class="footer-brand-desc" data-i18n="footerDesc">Modern, fast, and custom websites for entrepreneurs and small businesses. Based in Lorient, France.</p>
@@ -1100,7 +1111,7 @@
         <ul>
           <li><a href="#portfolio">Portfolio</a></li>
           <li><a href="#process">Our Process</a></li>
-          <li><a href="#why">Why Pixelo</a></li>
+          <li><a href="#why">Why Toilune</a></li>
           <li><a href="#">Blog</a></li>
         </ul>
       </div>
@@ -1130,7 +1141,7 @@
     </div>
 
     <div class="footer-bottom">
-      <p class="footer-copy" data-i18n="footerCopy">© 2025 Pixelo Studio. All rights reserved. — Lorient, France</p>
+      <p class="footer-copy" data-i18n="footerCopy">© 2025 Toilune. All rights reserved. — Lorient, France</p>
       <ul class="footer-legal">
         <li><a href="#" data-i18n="legal1">Privacy Policy</a></li>
         <li><a href="#" data-i18n="legal2">Legal Notice</a></li>
@@ -1151,7 +1162,7 @@
       // Hero
       heroAvailable: 'Available for new projects',
       heroTitle: 'We build websites<br>that <span class="grad-text">work for you.</span>',
-      heroDesc: 'Pixelo Studio builds modern, fast, and custom websites for entrepreneurs, freelancers, and small businesses. From design to launch, we handle everything — so you can focus on what you do best.',
+      heroDesc: 'Toilune builds modern, fast, and custom websites for entrepreneurs, freelancers, and small businesses. From design to launch, we handle everything — so you can focus on what you do best.',
       heroCtaPrimary: 'Get a Free Quote',
       heroCtaSecondary: 'View our work',
       trust1: 'Fast delivery', trust2: '100% custom design', trust3: 'Available on Fiverr & Malt',
@@ -1173,7 +1184,7 @@
       portTag: 'Our Work',
       portTitle: 'Websites that<br><span class="grad-text">make an impression.</span>',
       portBtn: 'Request similar project',
-      disclaimer: '<strong style="color:var(--gray2);font-weight:500;">About these projects —</strong> The websites showcased above — <em>Aether Studio</em> and <em>Maison Aurèle</em> — are fully functional concept sites designed and built from scratch by Pixelo Studio as demonstration pieces. They are not affiliated with any real company or brand, and were created exclusively to illustrate the quality and range of work we deliver to our clients.',
+      disclaimer: '<strong style="color:var(--gray2);font-weight:500;">About these projects —</strong> The websites showcased above — <em>Aether Studio</em> and <em>Maison Aurèle</em> — are fully functional concept sites designed and built from scratch by Toilune as demonstration pieces. They are not affiliated with any real company or brand, and were created exclusively to illustrate the quality and range of work we deliver to our clients.',
       // Process
       processTag: 'How it works',
       processTitle: 'From idea to live<br><span class="grad-text">in 4 simple steps.</span>',
@@ -1183,7 +1194,7 @@
       p3Title: 'Development', p3Desc: 'We build your website with clean code, optimal performance, and full mobile responsiveness. You see live previews.',
       p4Title: 'Launch & Handover', p4Desc: 'We deploy your site, provide training, and ensure everything runs smoothly. Ongoing support available.',
       // Why
-      whyTag: 'Why Pixelo Studio',
+      whyTag: 'Why Toilune',
       whyTitle: 'Quality you can<br><span class="grad-text">see and measure.</span>',
       w1Title: 'Blazing fast performance', w1Desc: 'Every site we build scores 95+ on Google Lighthouse. Speed is not a bonus — it\'s a requirement.',
       w2Title: 'Mobile-first by default', w2Desc: 'Over 60% of traffic comes from mobile. We design for the smallest screen first, then scale up.',
@@ -1206,7 +1217,7 @@
       // Footer
       footerDesc: 'Modern, fast, and custom websites for entrepreneurs and small businesses. Based in Lorient, France.',
       footerResponse: 'Response within 24h',
-      footerCopy: '© 2025 Pixelo Studio. All rights reserved. — Lorient, France',
+      footerCopy: '© 2025 Toilune. All rights reserved. — Lorient, France',
       legal1: 'Privacy Policy', legal2: 'Legal Notice', legal3: 'Terms of Service',
     },
     fr: {
@@ -1217,7 +1228,7 @@
       // Hero
       heroAvailable: 'Disponible pour de nouveaux projets',
       heroTitle: 'Nous créons des sites<br>qui <span class="grad-text">travaillent pour vous.</span>',
-      heroDesc: 'Pixelo Studio conçoit des sites modernes, rapides et sur-mesure pour les entrepreneurs, freelances et petites entreprises. Du design à la mise en ligne, nous gérons tout — pour que vous puissiez vous concentrer sur votre activité.',
+      heroDesc: 'Toilune conçoit des sites modernes, rapides et sur-mesure pour les entrepreneurs, freelances et petites entreprises. Du design à la mise en ligne, nous gérons tout — pour que vous puissiez vous concentrer sur votre activité.',
       heroCtaPrimary: 'Devis gratuit',
       heroCtaSecondary: 'Voir nos projets',
       trust1: 'Livraison rapide', trust2: 'Design 100% sur-mesure', trust3: 'Disponible sur Fiverr & Malt',
@@ -1239,7 +1250,7 @@
       portTag: 'Nos Réalisations',
       portTitle: 'Des sites qui<br><span class="grad-text">marquent les esprits.</span>',
       portBtn: 'Demander un projet similaire',
-      disclaimer: '<strong style="color:var(--gray2);font-weight:500;">À propos de ces projets —</strong> Les sites présentés ci-dessus — <em>Aether Studio</em> et <em>Maison Aurèle</em> — sont des sites de démonstration entièrement fonctionnels, conçus et développés de zéro par Pixelo Studio. Ils ne sont affiliés à aucune entreprise réelle et ont été créés exclusivement pour illustrer la qualité et la diversité de notre travail.',
+      disclaimer: '<strong style="color:var(--gray2);font-weight:500;">À propos de ces projets —</strong> Les sites présentés ci-dessus — <em>Aether Studio</em> et <em>Maison Aurèle</em> — sont des sites de démonstration entièrement fonctionnels, conçus et développés de zéro par Toilune. Ils ne sont affiliés à aucune entreprise réelle et ont été créés exclusivement pour illustrer la qualité et la diversité de notre travail.',
       // Process
       processTag: 'Comment ça marche',
       processTitle: 'De l\'idée à la mise en ligne<br><span class="grad-text">en 4 étapes simples.</span>',
@@ -1249,7 +1260,7 @@
       p3Title: 'Développement', p3Desc: 'Nous développons votre site avec un code propre, des performances optimales et une compatibilité mobile totale. Vous suivez l\'avancement en direct.',
       p4Title: 'Lancement & Livraison', p4Desc: 'Nous déployons votre site, nous vous formons à son utilisation et nous nous assurons que tout fonctionne parfaitement. Support continu disponible.',
       // Why
-      whyTag: 'Pourquoi Pixelo Studio',
+      whyTag: 'Pourquoi Toilune',
       whyTitle: 'Une qualité que vous<br><span class="grad-text">pouvez voir et mesurer.</span>',
       w1Title: 'Performance ultra-rapide', w1Desc: 'Chaque site que nous créons obtient 95+ sur Google Lighthouse. La rapidité n\'est pas un bonus — c\'est une exigence.',
       w2Title: 'Mobile-first par défaut', w2Desc: 'Plus de 60% du trafic vient du mobile. On conçoit d\'abord pour le plus petit écran, puis on adapte.',
@@ -1272,7 +1283,7 @@
       // Footer
       footerDesc: 'Sites modernes, rapides et sur-mesure pour les entrepreneurs et les petites entreprises. Basé à Lorient, France.',
       footerResponse: 'Réponse sous 24h',
-      footerCopy: '© 2025 Pixelo Studio. Tous droits réservés. — Lorient, France',
+      footerCopy: '© 2025 Toilune. Tous droits réservés. — Lorient, France',
       legal1: 'Politique de confidentialité', legal2: 'Mentions légales', legal3: 'Conditions d\'utilisation',
     }
   };
